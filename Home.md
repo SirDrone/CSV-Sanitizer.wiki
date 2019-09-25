@@ -12,4 +12,6 @@ For V 1.1, I will:
    * Add vertical-spacing after the Requirements Needed to Run Program section title
    * Remove the "seen below" part from the Further Help section regarding the driver
 
-Of course, more items will be added for the 1.1 update as more are presented :+1: 
+Of course, more items will be added for the 1.1 update as more are presented.
+
+Please continue creating issue notes and wiki pages as needed, though bear the above changes in-mind :+1: 
